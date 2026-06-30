@@ -1,0 +1,90 @@
+====================================
+Passenger Name : Rigved
+Age            : 18
+Gender         : M
+PNR Number     : 117929
+Route          : Hyderabad to Bangalore
+Seat Position  : Row 1 Seat 1
+====================================
+
+====================================
+Passenger Name : Rigved 
+Age            : 13
+Gender         : M
+PNR Number     : 118742
+Route          : Hyderabad to Bangalore
+Seat Position  : Row 1 Seat 1
+====================================
+
+====================================
+Passenger Name : RIGVED
+Age            : 14
+Gender         : M
+PNR Number     : 119859
+Route          : Hyderabad to Bangalore
+Seat Position  : Row 1 Seat 1
+====================================
+
+====================================
+Passenger Name : RIGVED
+Age            : 14
+Gender         : M
+PNR Number     : 119918
+Route          : Mumbai to Pune
+Seat Position  : Row 1 Seat 1
+====================================
+
+====================================
+Passenger Name : Yatin
+Age            : 19
+Gender         : M
+PNR Number     : 114557
+Route          : Hyderabad to Bangalore
+Seat Position  : Row 1 Seat 1
+====================================
+
+====================================
+Passenger Name : mithun
+Age            : 67
+Gender         : m
+PNR Number     : 100364
+Route          : Hyderabad to Bangalore
+Seat Position  : Row 1 Seat 1
+====================================
+
+====================================
+Passenger Name : Basa
+Age            : 45
+Gender         : F
+PNR Number     : 132734
+Route          : Mumbai to Pune
+Seat Position  : Row 1 Seat 1
+====================================
+
+====================================
+Passenger Name : mithuthi
+Age            : 18
+Gender         : F
+PNR Number     : 102620
+Route          : Hyderabad to Bangalore
+Seat Position  : Row 1 Seat 1
+====================================
+
+====================================
+Passenger Name : Mahesh
+Age            : 18
+Gender         : m
+PNR Number     : 115970
+Route          : Hyderabad to Bangalore
+Seat Position  : Row 1 Seat 1
+====================================
+
+====================================
+Passenger Name : tanush
+Age            : 99
+Gender         : M
+PNR Number     : 121952
+Route          : Hyderabad to Bangalore
+Seat Position  : Row 1 Seat 1
+====================================
+
